@@ -116,6 +116,7 @@
                 <option value="1538604642">VẬN HÀNH XE NÂNG HÀNG</option>
                 <option value="798209567">VẬN HÀNH CẦN TRỤC</option>
                 <option value="1969781180">VẬN HÀNH CẦU TRỤC</option>
+                <option value="1822371895">TIN HỌC/option>
             </select>
             <input type="text" id="studentName" placeholder="HỌ VÀ TÊN HỌC VIÊN" class="form-control" style="text-transform: uppercase;">
             <input type="text" id="studentDOB" placeholder="Ngày/tháng/năm sinh (VD: 01/01/2000)" class="form-control">
@@ -177,8 +178,8 @@
     </div>
 
 <script>
-    const BASE_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTgusT-lc4tl11z_8YIgP1Vdt0R_mm95CMCEU91Ep_gskkQMTWpJTzJ44yKFl1QS5YHDL8ZO8JyGTjr/pub?output=csv&gid=";
-    const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzVoK4epfyj0A-QVwsRQ1aW6UbKLflvXUAl1FvoGEk2vxOnuGqUzpmdLraT8ICqOjz6GQ/exec";
+    const BASE_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRoPlpOWeFoOOwIqyRltAudw4xq0uotsEJvinXU2NwYq88PWVldfSxrwZwQzEIUdIuNTIf9cOINi1Vg/pub?output=csv&gid=";
+    const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbyRb2w8Yo7FoKRSHkVFaAsLM5jqJNlKYOJsvmNDWFokIaGd4CaaBQUmQ69r2XDfa6Nbgw/exec";
     
     let allQuestions = [], selectedQuestions = [], studentAnswers = [];
     let currentQuestionIndex = 0, timeLeft = 1200, timerInterval, isSubmitted = false, cheatCount = 0;
